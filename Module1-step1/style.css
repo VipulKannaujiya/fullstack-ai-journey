@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    height: 100vh;
+    background-color: #0f172a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    background-color: #1e293b;
+    color: white;
+    padding: 32px;
+    border-radius: 12px;
+    text-align: center;
+    width: 320px;
+}
+
+.role{
+    color: #38bdf8;
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+.skills{
+    color: white;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+.goal{
+    color: #94a3b8;
+    margin: 12px 0 20px;
+    font-size: 14px;
+}
+
+.btn{
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.btn:hover{
+    background-color: #91deff;
+    transform: scale(1.05);
+    transition: all 0.2s ease;
+}
