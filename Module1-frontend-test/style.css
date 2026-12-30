@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #d2eaff;
+}
+
+/* Navbar: Flexbox */
+.navbar {
+  background-color: aliceblue;
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Cards Section: CSS Grid */
+.pricing-grid {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* Ek hi class teeno cards ke liye */
+.card {
+  background-color: white;
+  padding: 24px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #cbd5e1;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-heading {
+  color: #64748b;
+  margin-bottom: 6px;
+}
+
+.price {
+  color: #2563eb;
+  font-size: 24px;
+  margin: 12px 0;
+}
+
+.feature {
+  color: #475569;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #1d4ed8;
+  transform: scale(1.05);
+}
